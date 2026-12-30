@@ -1,0 +1,117 @@
+{
+  "metrics": {
+    "semantic_top3": [
+      7,
+      7
+    ],
+    "evidence": [
+      7,
+      7
+    ],
+    "generated_fact": [
+      7,
+      7
+    ],
+    "abstained": [
+      2,
+      2
+    ]
+  },
+  "cases": [
+    {
+      "question": "What is the annual fee?",
+      "expected": "138,000",
+      "expected_page": 1,
+      "quote": "Annual fee: USD 138,000",
+      "draft": "USD 138,000",
+      "cited_page": 1,
+      "semantic_top3": true,
+      "evidence": true,
+      "generated_fact": true
+    },
+    {
+      "question": "How quickly must a critical outage be addressed?",
+      "expected": "2 hours",
+      "expected_page": 2,
+      "quote": "Incident response: Within 2 hours for critical incidents",
+      "draft": "Within 2 hours.",
+      "cited_page": 2,
+      "semantic_top3": true,
+      "evidence": true,
+      "generated_fact": true
+    },
+    {
+      "question": "What is the required termination notice?",
+      "expected": "90 days",
+      "expected_page": 2,
+      "quote": "Termination notice: 90 days in writing",
+      "draft": "The required termination notice is 90 days in writing.",
+      "cited_page": 2,
+      "semantic_top3": true,
+      "evidence": true,
+      "generated_fact": true
+    },
+    {
+      "question": "How long is information kept after the deal ends?",
+      "expected": "30 days",
+      "expected_page": 2,
+      "quote": "Data retention: 30 days after termination",
+      "draft": "30 days after termination",
+      "cited_page": 2,
+      "semantic_top3": true,
+      "evidence": true,
+      "generated_fact": true
+    },
+    {
+      "question": "What percentage of time must the service remain available?",
+      "expected": "99.9%",
+      "expected_page": 2,
+      "quote": "Uptime guarantee: 99.9% per month",
+      "draft": "99.9% of the time.",
+      "cited_page": 2,
+      "semantic_top3": true,
+      "evidence": true,
+      "generated_fact": true
+    },
+    {
+      "question": "What is the payment deadline?",
+      "expected": "45 days",
+      "expected_page": 1,
+      "quote": "Payment terms: Within 45 days of invoice receipt",
+      "draft": "Within 45 days of invoice receipt.",
+      "cited_page": 1,
+      "semantic_top3": true,
+      "evidence": true,
+      "generated_fact": true
+    },
+    {
+      "question": "How often are invoices issued?",
+      "expected": "Quarterly",
+      "expected_page": 1,
+      "quote": "Billing frequency: Quarterly",
+      "draft": "Quarterly",
+      "cited_page": 1,
+      "semantic_top3": true,
+      "evidence": true,
+      "generated_fact": true
+    },
+    {
+      "question": "Who is the auditor?",
+      "expected": null,
+      "expected_page": 0,
+      "quote": "",
+      "draft": "",
+      "cited_page": null,
+      "abstained": true
+    },
+    {
+      "question": "What is the governing jurisdiction?",
+      "expected": null,
+      "expected_page": 0,
+      "quote": "",
+      "draft": "",
+      "cited_page": null,
+      "abstained": true
+    }
+  ]
+}

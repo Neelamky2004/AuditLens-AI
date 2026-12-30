@@ -1,0 +1,44 @@
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+*.log
+*.db*
+.env*
+*.conf
+*.pid
+*.png
+*.tmp
+
+
+models/
+*.gguf
+*.onnx
+
+
+.ruff_cache/
+.coverage
+htmlcov/
+
+
+# Private documents, credentials and local artifacts
+*.pdf
+!samples/Northstar Agreement v01.pdf
+!samples/Northstar Agreement v02.pdf
+*.pem
+*.key
+*.p12
+*.pfx
+*.sqlite*
+*.csv
+*.docx
+*.xlsx
+
+# Local interview preparation and internal reports
+CODE_GUIDE.md
+PORTFOLIO.md
+*progress*.md
+*planning*.md
+!docs/
+!docs/demo.png
