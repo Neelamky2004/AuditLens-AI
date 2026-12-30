@@ -61,6 +61,7 @@ function App() {
     [result, setResult] = useState(null);
   const [error, warn] = useState(""),
     [busy, work] = useState(false),
+    [loading, setLoading] = useState(true),
     [source, show] = useState(null);
   const [generate, setGenerate] = useState(true),
     [models, setModels] = useState(null);
@@ -77,7 +78,7 @@ function App() {
     api("models")
       .then(setModels)
       .catch((e) => warn(e.message));
-    refresh().catch((e) => warn(e.message));
+    refresh().catch((e) => warn(e.message)).finally(() => setLoading(false));
   }, []);
   useEffect(() => {
     let active = true;
@@ -187,6 +188,8 @@ function App() {
         {docs.reduce((n, d) => n + d.count, 0)} pages indexed ·{" "}
         {docs.filter((d) => d.sample).length} synthetic samples
       </p>
+      {!loading && docs.length === 0 && <p>No documents yet. Upload a text-based PDF to begin.</p>}
+      {loading && <p role="status">Loading documents?</p>}
       {docs.map((d) => (
         <div className="doc" key={d.id}>
           <button className="doclink" onClick={() => open(d)}>
@@ -484,7 +487,7 @@ function App() {
         </nav>
         <div className="sidefoot">
           <div className="server">
-            <i /> {docs.length ? "PostgreSQL connected" : "Connecting…"}
+            <i /> {loading ? "Loading..." : error ? "Check connection" : "Local workspace"}
           </div>
           <a href="/docs" target="_blank" rel="noreferrer">
             <Icon name="book" />

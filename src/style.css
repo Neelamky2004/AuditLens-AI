@@ -3,7 +3,7 @@
 }
 body {
   --ink: #15293b;
-  --teal: #006e63;
+  --teal: #24476f;
   --line: #dfe6e9;
   color: var(--ink);
   background: #f4f7f9;
@@ -82,7 +82,7 @@ header,
 .pdf {
   display: grid;
   place-items: center;
-  background: #137567;
+  background: #294d76;
   border-radius: 10px;
   width: 37px;
   height: 37px;
@@ -90,7 +90,7 @@ header,
 }
 .brand em {
   font-size: 13px;
-  color: #70e1cd;
+  color: #c1d2ed;
   font-style: normal;
   margin-left: -5px;
 }
@@ -111,11 +111,11 @@ nav button:hover,
   background: #203a4c;
 }
 nav [aria-pressed="true"] {
-  background: #214854;
+  background: #243d60;
   color: white;
 }
 nav [aria-pressed="true"] svg {
-  color: #64e1c5;
+  color: #b5cae9;
 }
 .sidefoot {
   margin-top: auto;
@@ -267,7 +267,7 @@ form input {
 .badge,
 .filters button[aria-pressed="true"] {
   color: var(--teal);
-  background: #def5ef;
+  background: #e7eef6;
 }
 .badge,
 .count {
@@ -317,7 +317,7 @@ form input {
   background: #eef8f6;
 }
 .cell:last-child {
-  color: #00685b;
+  color: #294d76;
   font-weight: 600;
 }
 small {
@@ -360,7 +360,7 @@ small {
   justify-items: center;
   gap: 5px;
   color: var(--teal);
-  background: #f5fbfa;
+  background: #f3f7fb;
   padding: 20px 6px;
   border: 1px dashed #8bbab4;
   border-radius: 12px;
@@ -368,7 +368,7 @@ small {
   font-weight: 600;
 }
 .drop:hover {
-  background: #e8f7f4;
+  background: #e6edf6;
 }
 .answers {
   margin: 16px 0;
@@ -604,7 +604,7 @@ form,
 /* Contract review workspace */
 body {
   --ink: #172d41;
-  --teal: #096759;
+  --teal: #24476f;
   --line: #dae3e9;
   background: #f3f6f8;
   font-family: "Segoe UI", system-ui, sans-serif;
@@ -620,7 +620,7 @@ aside {
   letter-spacing: -0.8px;
 }
 .brand b {
-  background: linear-gradient(135deg, #189b89, #087869);
+  background: linear-gradient(135deg, #189b89, #294d76);
   box-shadow: inset 0 0 0 1px #ffffff17;
 }
 nav {
@@ -631,7 +631,7 @@ nav button {
   color: #c6d5e0;
 }
 nav [aria-pressed="true"] {
-  background: #1d4352;
+  background: #243d60;
   box-shadow: inset 3px 0 #56d7bb;
 }
 main {
@@ -718,7 +718,7 @@ h2 {
   font-variant-numeric: tabular-nums;
 }
 .stats article:nth-child(3) {
-  background: linear-gradient(107deg, #103b40, #0c5c53);
+  background: linear-gradient(107deg, #1b3556, #294566);
   color: white;
   border-color: #154e4a;
 }
@@ -840,7 +840,7 @@ blockquote {
 }
 .row .cell:nth-child(3) {
   font-weight: 600;
-  color: #085e57;
+  color: #294d76;
 }
 .cell small {
   margin-top: 7px;
